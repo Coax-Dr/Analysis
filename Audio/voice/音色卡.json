@@ -1,0 +1,63 @@
+{
+  "name": "默认配音音色 v02",
+  "voice_id": "analysis_voice_02",
+  "source_audio": "12月14日 4.m4a",
+  "source_duration_sec": 29.1,
+  "created": "2026-12-14",
+  "provider": "MiniMax",
+  "endpoint": "https://api.minimax.io/v1/t2a_v2",
+  "clone_endpoint": "https://api.minimax.io/v1/voice_clone",
+  "model": "speech-2.8-hd",
+  "speed": 0.97,
+  "vol": 1,
+  "pitch": 0,
+  "audio": {
+    "sample_rate": 32000,
+    "bitrate": 128000,
+    "format": "mp3",
+    "channel": 1
+  },
+  "subtitle": {
+    "enable": true,
+    "type": "sentence"
+  },
+  "measured": {
+    "chars_per_minute": 285,
+    "note": "2258 字约 8 分 02 秒，无停顿"
+  },
+  "maintenance": {
+    "keepalive_days": 7,
+    "rule": "音色若 7 天内未被正式调用会被系统删除，至少每 7 天合成一次",
+    "voice_slots_used": "2/10"
+  },
+  "text_normalization_mode": "quality",
+  "pronunciation_dict": {
+    "tone": [
+      "行业/(hang2)(ye4)",
+      "董事长/(dong3)(shi4)(zhang3)",
+      "长约/(chang2)(yue1)",
+      "重多了/(zhong4)多了",
+      "供应/(gong1)(ying4)",
+      "销量/(xiao1)(liang4)",
+      "分量/(fen4)(liang4)",
+      "还得/(hai2)(dei3)",
+      "转回来/(zhuan3)回来",
+      "卡着/(ka3)着",
+      "差额/(cha1)(e2)",
+      "靠量摊/(kao4)(liang4)摊",
+      "反应/(fan3)(ying4)",
+      "得买/(dei3)买",
+      "得养/(dei3)养",
+      "得靠/(dei3)靠",
+      "得重新/(dei3)重新",
+      "你得明白/(ni3)(dei3)明白",
+      "也得说/(ye3)(dei3)说",
+      "得掏/(dei3)掏",
+      "至少得到/(zhi4)(shao3)(dei3)(dao4)"
+    ]
+  },
+  "emotion_default": "calm",
+  "section_pause": 1.5,
+  "note_speed": "0.97：快读段 ×1.12，慢读段 ×0.9",
+  "rebuilt": "2026-12-15 灾后重建（原音色卡丢失，参数按对话记录恢复）"
+}

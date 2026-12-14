@@ -1,0 +1,13 @@
+[
+   {
+      "text": "这是默认配音音色 v02 的样音。声音清晰，适合知识类口播。",
+      "pronounce_text": "这是默认配音音色v零二的样音。声音清晰，适合知识类口播。",
+      "time_begin": 0.0,
+      "time_end": 6053.28798185941,
+      "text_begin": 0,
+      "text_end": 30,
+      "pronounce_text_begin": 0,
+      "pronounce_text_end": 28,
+      "is_final_segment": true
+   }
+]
