@@ -6,7 +6,8 @@ Thumbs.db
 
 # 案例与音视频不提交（2026-12-17）
 # 所有 Cases 内容
-Cases/
+Cases/2026-12-12_华为终端预警*/
+Cases/2026-12-04_FSD推送国内*/
 # Audio / Video 下按日期命名的案例文件夹（保留 voice/、tools/）
 Audio/20*/
 Video/20*/
