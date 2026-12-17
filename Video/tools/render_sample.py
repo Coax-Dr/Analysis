@@ -114,7 +114,6 @@ def main():
         img = base.copy()
         d = ImageDraw.Draw(img)
 
-        d.text((margins, 120), "CASE C-002", font=f_small, fill=MUTED)
         d.text((W - margins, 120), "华为终端「明后年困难」", font=f_small, fill=MUTED, anchor="ra")
         d.line([(margins, 180), (W - margins, 180)], fill=LINE, width=2)
         d.text((margins, 240), "01 · 开场", font=f_kicker, fill=ACCENT)
